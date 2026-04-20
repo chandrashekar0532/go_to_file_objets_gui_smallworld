@@ -1,0 +1,2 @@
+goto_file_objects_gui_dialog
+goto_file_objects_gui_plugin

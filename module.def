@@ -1,0 +1,6 @@
+goto_file_objects_gui	1
+
+description
+	goto objects with file path
+end
+
